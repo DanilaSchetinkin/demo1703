@@ -1,0 +1,72 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="demo17032026.ProductWindow"
+        x:CompileBindings="False"
+        Title="ProductWindow">
+  <Grid ColumnDefinitions="*,*,*" RowDefinitions="*,*,*">
+	  <TextBox
+      Name="SearchBox"
+      Width="200"
+      VerticalAlignment="Center"
+      HorizontalAlignment="Center"
+      KeyUp="SearchBox_KeyUp"></TextBox>
+      <ComboBox Grid.Column="1"
+                Name="SortBox"
+                Width="100"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center"
+                SelectionChanged="SortBox_SelectionChanged">
+      <ComboBoxItem>По возрастанию</ComboBoxItem>
+      <ComboBoxItem>По убыванию</ComboBoxItem>
+      </ComboBox>
+      <ComboBox Grid.Column="2"
+                Width="100"
+                Name="FilterBox"
+                VerticalAlignment="Center" HorizontalAlignment="Center"
+                SelectionChanged="FilterBox_SelectionChanged"></ComboBox>
+      <ListBox Name="TovarList"
+               Grid.Column="1"
+               Grid.Row="1" Grid.ColumnSpan="2"
+               Grid.RowSpan="2">
+		  <ListBox.ItemTemplate>
+			  <DataTemplate>
+				  <Grid ColumnDefinitions="*,*,*">
+                      <Border BorderBrush="Black" Margin="5" Width="210" BorderThickness="2">
+                  <Image Grid.Column="0" Height="150" Width="200" Source="{Binding ImagePath}"></Image>
+                  </Border>
+                      
+                          <Border Grid.Column="1" BorderBrush="Black" BorderThickness="1">
+                              <StackPanel VerticalAlignment="Top" Grid.Column="1">
+                          <StackPanel VerticalAlignment="Top" Grid.Column="1" Orientation="Horizontal">
+                  <TextBlock Text="{Binding CategoryNameNavigation.CategoryName}"></TextBlock>
+                  <TextBlock Text=" | "></TextBlock>
+                      <TextBlock Text="{Binding TovarNameNavigation.TovarName}"></TextBlock>
+                  </StackPanel>
+                      <StackPanel VerticalAlignment="Bottom" Grid.Column="1">
+                          <TextBlock Text="{Binding Description}" TextWrapping="Wrap"></TextBlock>
+                      <TextBlock Text="{Binding ProizvoditelNameNavigation.ProizvoditelName}"></TextBlock>
+                      <TextBlock Text="{Binding PostavshikNavigation.PostavshikName}" ></TextBlock>
+                      <TextBlock Text="{Binding Cost}"></TextBlock>
+                      <TextBlock Text="{Binding Ed}"></TextBlock>
+                          <TextBlock Text="{Binding Sklad}"></TextBlock>
+                          <Button Tag="{Binding Id}" Content="Удалить" Background="Red" Click="Remove_Click"></Button>
+                  </StackPanel>
+                                  </StackPanel>
+                              </Border>
+                              <Border Grid.Column="2" BorderBrush="Black" Margin="5" Width="200" BorderThickness="2">
+                      <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Grid.Column="2">
+                      <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center" Text="{Binding Sale}"></TextBlock>
+                      </StackPanel>
+                                  </Border>
+                  </Grid>
+              </DataTemplate>
+          </ListBox.ItemTemplate>
+      </ListBox>
+
+      <Button Grid.Column="0" Grid.Row="1" Content="Назад" HorizontalAlignment="Center" Click="Exit_Click"></Button>
+      <Button Grid.Column="0" Grid.Row="2" Content="Добавить продукт" VerticalAlignment="Center" HorizontalAlignment="Center" Click="Add_Click"></Button>
+  </Grid>
+</Window>
