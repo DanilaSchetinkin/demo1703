@@ -5,5 +5,12 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="demo17032026.AddEditWindow"
         Title="AddEditWindow">
-  Welcome to Avalonia!
+  <StackPanel>
+						
+                            <ComboBox Name="BoxManufacturer"></ComboBox>
+
+                            <DatePicker Name="DateProdPicker"></DatePicker>
+           
+                            <Button  Name="ButtonSave" Background="Purple" ></Button>
+                    </StackPanel>
 </Window>

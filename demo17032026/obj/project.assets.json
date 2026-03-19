@@ -4071,11 +4071,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\demo17032026.csproj",
+      "projectUniqueName": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\demo17032026.csproj",
       "projectName": "demo17032026",
-      "projectPath": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\demo17032026.csproj",
+      "projectPath": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\demo17032026.csproj",
       "packagesPath": "C:\\Users\\User1.11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\obj\\",
+      "outputPath": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\User1.11\\AppData\\Roaming\\NuGet\\NuGet.Config",

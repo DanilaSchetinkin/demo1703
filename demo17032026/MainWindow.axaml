@@ -11,5 +11,6 @@
     <TextBlock Text="Пароль"></TextBlock>
         <TextBox Name="PasswordBox"></TextBox>
         <Button Content="Войти" Click="Button_Click"></Button>
+        <Button Content="Войти как гость" Click="Button_Click_1"></Button>
     </StackPanel>
 </Window>

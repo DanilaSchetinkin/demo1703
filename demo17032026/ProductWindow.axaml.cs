@@ -13,14 +13,43 @@ public partial class ProductWindow : Window
     public ProductWindow()
     {
         InitializeComponent();
+        
+        AddButton.IsVisible = false;
+        SearchBox.IsVisible = false;
+        SortBox.IsVisible = false;
+        FilterBox.IsVisible = false;
+
+        StaticInfo.isAdmin = false;
+
+        var ctx = new SchetinkinContext();
+        var tovar = ctx.Tovars.Include(x => x.PostavshikNavigation).ToList();
+        tovar = ctx.Tovars.Include(x => x.CategoryNameNavigation).ToList();
+        tovar = ctx.Tovars.Include(x => x.TovarNameNavigation).ToList();
+        tovar = ctx.Tovars.Include(x => x.ProizvoditelNameNavigation).ToList();
+
+        TovarList.ItemsSource = tovar;
+
     }
 
+    
     public ProductWindow(User user)
     {
         InitializeComponent();
         GetProduct();
         PullFilterBox();
+         
+        if (user.RoleId == 2)
+        {
+            AddButton.IsVisible = false;
+        }
+
+        var ctx = new SchetinkinContext();
+        
+
+        TextFio.Text = user.Fio;
     }
+
+    
 
     public void GetProduct()
     {
@@ -123,5 +152,6 @@ public partial class ProductWindow : Window
 
             GetProduct();
         }
+
     }
 }

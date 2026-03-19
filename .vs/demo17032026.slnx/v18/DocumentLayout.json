@@ -1,50 +1,70 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\",
+  "WorkspaceRootPath": "C:\\Users\\User1.11\\source\\repos\\demo1703\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\productwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\productwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\productwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\productwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\addeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\addeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\addeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\addeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\addeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\addeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\productwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\productwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\productwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\productwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\errorwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\errorwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\errorwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\errorwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\errorwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo17032026\\demo17032026\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\tovarname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\tovarname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\staticinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\staticinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\errorwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\errorwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|c:\\users\\user1.11\\source\\repos\\demo1703\\demo17032026\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB6FA-4E7C-8BDB-BA93-ACC70C8EDC2A}|demo17032026\\demo17032026.csproj|solutionrelative:demo17032026\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,15 +74,65 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "demo17032026\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\MainWindow.axaml",
+              "RelativeToolTip": "demo17032026\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T08:58:07.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\User.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\User.cs",
+              "RelativeToolTip": "demo17032026\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:24:58.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Role.cs",
+              "RelativeToolTip": "demo17032026\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:24:53.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ErrorWindow.axaml",
+              "RelativeDocumentMoniker": "demo17032026\\ErrorWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ErrorWindow.axaml",
+              "RelativeToolTip": "demo17032026\\ErrorWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T09:23:59.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AddEditWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\AddEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\AddEditWindow.axaml",
               "RelativeDocumentMoniker": "demo17032026\\AddEditWindow.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\AddEditWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\AddEditWindow.axaml",
               "RelativeToolTip": "demo17032026\\AddEditWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-18T13:00:37.513Z",
@@ -71,58 +141,10 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AddEditWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\AddEditWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo17032026\\AddEditWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\AddEditWindow.axaml.cs",
-              "RelativeToolTip": "demo17032026\\AddEditWindow.axaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T13:00:37.431Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "demo17032026\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Category.cs",
-              "RelativeToolTip": "demo17032026\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T10:11:36.782Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ErrorWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ErrorWindow.axaml",
-              "RelativeDocumentMoniker": "demo17032026\\ErrorWindow.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ErrorWindow.axaml",
-              "RelativeToolTip": "demo17032026\\ErrorWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-17T09:23:59.739Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ErrorWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ErrorWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo17032026\\ErrorWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ErrorWindow.axaml.cs",
-              "RelativeToolTip": "demo17032026\\ErrorWindow.axaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T09:23:59.469Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "ProductWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ProductWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ProductWindow.axaml",
               "RelativeDocumentMoniker": "demo17032026\\ProductWindow.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ProductWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ProductWindow.axaml",
               "RelativeToolTip": "demo17032026\\ProductWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-17T09:21:50.813Z",
@@ -130,36 +152,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ProductWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ProductWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo17032026\\ProductWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\ProductWindow.axaml.cs",
-              "RelativeToolTip": "demo17032026\\ProductWindow.axaml.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAgwGoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Tovar.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Tovar.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\Tovar.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Tovar.cs",
+              "RelativeToolTip": "demo17032026\\Models\\Tovar.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCAAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T09:21:50.697Z",
+              "WhenOpened": "2026-03-19T11:44:23.452Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Postavshik.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Postavshik.cs",
-              "RelativeDocumentMoniker": "demo17032026\\Models\\Postavshik.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Postavshik.cs",
-              "RelativeToolTip": "demo17032026\\Models\\Postavshik.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AddEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\AddEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo17032026\\AddEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\AddEditWindow.axaml.cs",
+              "RelativeToolTip": "demo17032026\\AddEditWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T10:13:36.334Z"
+              "WhenOpened": "2026-03-18T13:00:37.431Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo17032026\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\MainWindow.axaml.cs",
+              "RelativeToolTip": "demo17032026\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:15:34.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Proizvoditel.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Proizvoditel.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Proizvoditel.cs",
               "RelativeDocumentMoniker": "demo17032026\\Models\\Proizvoditel.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\Models\\Proizvoditel.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Proizvoditel.cs",
               "RelativeToolTip": "demo17032026\\Models\\Proizvoditel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -167,26 +203,99 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\MainWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo17032026\\MainWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\MainWindow.axaml.cs",
-              "RelativeToolTip": "demo17032026\\MainWindow.axaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "Postavshik.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Postavshik.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\Postavshik.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Postavshik.cs",
+              "RelativeToolTip": "demo17032026\\Models\\Postavshik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T09:15:34.885Z"
+              "WhenOpened": "2026-03-17T10:13:36.334Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MainWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\MainWindow.axaml",
-              "RelativeDocumentMoniker": "demo17032026\\MainWindow.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo17032026\\demo17032026\\MainWindow.axaml",
-              "RelativeToolTip": "demo17032026\\MainWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-17T08:58:07.118Z"
+              "DocumentIndex": 9,
+              "Title": "Tovarname.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Tovarname.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\Tovarname.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Tovarname.cs",
+              "RelativeToolTip": "demo17032026\\Models\\Tovarname.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:55:34.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StaticInfo.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\StaticInfo.cs",
+              "RelativeDocumentMoniker": "demo17032026\\StaticInfo.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\StaticInfo.cs",
+              "RelativeToolTip": "demo17032026\\StaticInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:42:23.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ErrorWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo17032026\\ErrorWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ErrorWindow.axaml.cs",
+              "RelativeToolTip": "demo17032026\\ErrorWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:23:59.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "demo17032026\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\Models\\Category.cs",
+              "RelativeToolTip": "demo17032026\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:11:36.782Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "824e28a6-3942-4a0c-a779-727a374633df",
+        "Display": 1,
+        "X": 552,
+        "Y": 121,
+        "Width": 1578,
+        "Height": 792,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ProductWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo17032026\\ProductWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\demo1703\\demo17032026\\ProductWindow.axaml.cs",
+              "RelativeToolTip": "demo17032026\\ProductWindow.axaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:21:50.697Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -14,7 +14,7 @@ namespace demo17032026
         private void Button_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
         {
             var ctx = new SchetinkinContext();
-            var user = ctx.Users.FirstOrDefault(x=> x.Login == LoginBox.Text && x.Password == PasswordBox.Text);
+            var user = ctx.Users.FirstOrDefault(x => x.Login == LoginBox.Text && x.Password == PasswordBox.Text);
 
             if (user != null)
             {
@@ -27,6 +27,13 @@ namespace demo17032026
                 ErrorWindow errorWindow = new ErrorWindow();
                 errorWindow.Show();
             }
+        }
+
+        private void Button_Click_1(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            ProductWindow productWindow = new ProductWindow();
+            productWindow.Show();
+            this.Close();
         }
     }
 }

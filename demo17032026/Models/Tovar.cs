@@ -30,6 +30,8 @@ public partial class Tovar
 
     public string? Image { get; set; }
 
+    public bool isVisible => StaticInfo.isAdmin;
+
     public Bitmap? ImagePath {
         get
         {
